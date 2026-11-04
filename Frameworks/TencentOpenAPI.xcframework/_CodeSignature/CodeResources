@@ -4,247 +4,183 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
 		<data>
 		NyClSJF5AkbzsaKwZiYthWwFtEQ=
 		</data>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/QQApiInterface.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/QQApiInterface.h</key>
 		<data>
 		gGvGGJpjkKChFdTHG4JCYcZFU4Q=
 		</data>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
 		<data>
 		esGx2t1F+90ifcIvwQVGW3Q9gRs=
 		</data>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/SDKDef.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/SDKDef.h</key>
 		<data>
 		pNuALDKV3dBaHRTHj87Ha0FRn2M=
 		</data>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/TencentOAuth.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/TencentOAuth.h</key>
 		<data>
 		qY4CtCUAIMH/VEBpkqo8h+uRhy8=
 		</data>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/TencentOpenApiUmbrellaHeader.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/TencentOpenApiUmbrellaHeader.h</key>
 		<data>
 		qGEWrIy0/CmpJkMMCxSd9xQoDh0=
 		</data>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/PrivacyInfo.xcprivacy</key>
+		<key>ios-arm64/TencentOpenAPI.framework/PrivacyInfo.xcprivacy</key>
 		<data>
 		6PyG/Sn5jh81qqGDYJ701GSxHBw=
 		</data>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/TencentOpenAPI</key>
+		<key>ios-arm64/TencentOpenAPI.framework/TencentOpenAPI</key>
 		<data>
-		zhzY6q5hBfr8FmOfXQA1LNh9+uQ=
+		Z1uHQ81nEmkg9Tdy7HRf7VEoACU=
 		</data>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
 		<data>
 		NyClSJF5AkbzsaKwZiYthWwFtEQ=
 		</data>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/QQApiInterface.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/QQApiInterface.h</key>
 		<data>
 		gGvGGJpjkKChFdTHG4JCYcZFU4Q=
 		</data>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
 		<data>
 		esGx2t1F+90ifcIvwQVGW3Q9gRs=
 		</data>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/SDKDef.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/SDKDef.h</key>
 		<data>
 		pNuALDKV3dBaHRTHj87Ha0FRn2M=
 		</data>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/TencentOAuth.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/TencentOAuth.h</key>
 		<data>
 		qY4CtCUAIMH/VEBpkqo8h+uRhy8=
 		</data>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/TencentOpenApiUmbrellaHeader.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/TencentOpenApiUmbrellaHeader.h</key>
 		<data>
 		qGEWrIy0/CmpJkMMCxSd9xQoDh0=
 		</data>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/PrivacyInfo.xcprivacy</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/PrivacyInfo.xcprivacy</key>
 		<data>
 		6PyG/Sn5jh81qqGDYJ701GSxHBw=
 		</data>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/TencentOpenAPI</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/TencentOpenAPI</key>
 		<data>
-		WekdkVkYtv+g4tkZiPWiGIkEVhY=
+		KA0YPUXLMTMXXKbVsAFQjmDKRM8=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			NyClSJF5AkbzsaKwZiYthWwFtEQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			foQZVVDy5Y31H0ExXBx9x0xFKY8cAS8r03UUsRf4BiE=
 			</data>
 		</dict>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/QQApiInterface.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/QQApiInterface.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			gGvGGJpjkKChFdTHG4JCYcZFU4Q=
-			</data>
 			<key>hash2</key>
 			<data>
 			MxO8YQDQsllAe5FE7OhaoXJ0m7es4H7C/BX/1bwH/aM=
 			</data>
 		</dict>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			esGx2t1F+90ifcIvwQVGW3Q9gRs=
-			</data>
 			<key>hash2</key>
 			<data>
 			zaU96f0KPDIQOvvSCFZI0o7rVNdHm8+lTtxuWq103VU=
 			</data>
 		</dict>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/SDKDef.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/SDKDef.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			pNuALDKV3dBaHRTHj87Ha0FRn2M=
-			</data>
 			<key>hash2</key>
 			<data>
 			GqM+994bCqOt7Y0BeiHKE53NauFkYQkGums/PGAPcyo=
 			</data>
 		</dict>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/TencentOAuth.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/TencentOAuth.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			qY4CtCUAIMH/VEBpkqo8h+uRhy8=
-			</data>
 			<key>hash2</key>
 			<data>
 			xT3XtPEo90J7djfYWyf/8z0YS2IzECDHUGqfpQUYM9g=
 			</data>
 		</dict>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/Headers/TencentOpenApiUmbrellaHeader.h</key>
+		<key>ios-arm64/TencentOpenAPI.framework/Headers/TencentOpenApiUmbrellaHeader.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			qGEWrIy0/CmpJkMMCxSd9xQoDh0=
-			</data>
 			<key>hash2</key>
 			<data>
 			/WKoVcUHfNNJlwWXqATrmrg8erC1ZXQ33PY6t7yp7o0=
 			</data>
 		</dict>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/PrivacyInfo.xcprivacy</key>
+		<key>ios-arm64/TencentOpenAPI.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6PyG/Sn5jh81qqGDYJ701GSxHBw=
-			</data>
 			<key>hash2</key>
 			<data>
 			3I1+H5p9p/M4HzB0a1kgbuYs4iW2n+O8u2YjT4RZvjU=
 			</data>
 		</dict>
-		<key>ios-arm64_armv7/TencentOpenAPI.framework/TencentOpenAPI</key>
+		<key>ios-arm64/TencentOpenAPI.framework/TencentOpenAPI</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			zhzY6q5hBfr8FmOfXQA1LNh9+uQ=
-			</data>
 			<key>hash2</key>
 			<data>
-			HuKrqZm0EY143fBavTx2/WzpepcKXaNOqqViYC6ArMI=
+			h1kkwM5bXCOLGg/RETdTWWhTwGygfDiSQK+Hgff9bdA=
 			</data>
 		</dict>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			NyClSJF5AkbzsaKwZiYthWwFtEQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			foQZVVDy5Y31H0ExXBx9x0xFKY8cAS8r03UUsRf4BiE=
 			</data>
 		</dict>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/QQApiInterface.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/QQApiInterface.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			gGvGGJpjkKChFdTHG4JCYcZFU4Q=
-			</data>
 			<key>hash2</key>
 			<data>
 			MxO8YQDQsllAe5FE7OhaoXJ0m7es4H7C/BX/1bwH/aM=
 			</data>
 		</dict>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			esGx2t1F+90ifcIvwQVGW3Q9gRs=
-			</data>
 			<key>hash2</key>
 			<data>
 			zaU96f0KPDIQOvvSCFZI0o7rVNdHm8+lTtxuWq103VU=
 			</data>
 		</dict>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/SDKDef.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/SDKDef.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			pNuALDKV3dBaHRTHj87Ha0FRn2M=
-			</data>
 			<key>hash2</key>
 			<data>
 			GqM+994bCqOt7Y0BeiHKE53NauFkYQkGums/PGAPcyo=
 			</data>
 		</dict>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/TencentOAuth.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/TencentOAuth.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			qY4CtCUAIMH/VEBpkqo8h+uRhy8=
-			</data>
 			<key>hash2</key>
 			<data>
 			xT3XtPEo90J7djfYWyf/8z0YS2IzECDHUGqfpQUYM9g=
 			</data>
 		</dict>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/Headers/TencentOpenApiUmbrellaHeader.h</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/TencentOpenApiUmbrellaHeader.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			qGEWrIy0/CmpJkMMCxSd9xQoDh0=
-			</data>
 			<key>hash2</key>
 			<data>
 			/WKoVcUHfNNJlwWXqATrmrg8erC1ZXQ33PY6t7yp7o0=
 			</data>
 		</dict>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/PrivacyInfo.xcprivacy</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6PyG/Sn5jh81qqGDYJ701GSxHBw=
-			</data>
 			<key>hash2</key>
 			<data>
 			3I1+H5p9p/M4HzB0a1kgbuYs4iW2n+O8u2YjT4RZvjU=
 			</data>
 		</dict>
-		<key>ios-arm64_i386_x86_64-simulator/TencentOpenAPI.framework/TencentOpenAPI</key>
+		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/TencentOpenAPI</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			WekdkVkYtv+g4tkZiPWiGIkEVhY=
-			</data>
 			<key>hash2</key>
 			<data>
-			ukOfNfnbdVJM2zXbxuRncy8mqjIwEo/VB2feUNw7pYU=
+			4AB5OWgvX1KRfp22mNvlh4vZzUkhkAuyykEcBeblXTw=
 			</data>
 		</dict>
 	</dict>
