@@ -9,8 +9,8 @@
 Pod::Spec.new do |s|
 
   s.name         = "QQOpenSDK"
-  s.version      = "3.6.22"
-  s.summary      = "QQ Open SDK 3.6.22 version"
+  s.version      = "3.6.23"
+  s.summary      = "QQ Open SDK 3.6.23 version"
 
   s.homepage     = "https://open.tencent.com"
 

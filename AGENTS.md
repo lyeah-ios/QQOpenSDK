@@ -2,8 +2,8 @@
 
 ## 项目定位
 
-- 本仓库通过 CocoaPods 分发腾讯 iOS SDK 的预编译 XCFramework，不包含 SDK 实现源码。
-- `QQOpenSDK.podspec` 是包定义；`Frameworks/TencentOpenAPI.xcframework` 是交付制品。
+- 本仓库通过 CocoaPods 和 Swift Package Manager 分发腾讯 iOS SDK 的预编译 XCFramework，不包含 SDK 实现源码。
+- `QQOpenSDK.podspec` 和 `Package.swift` 是包定义；`Frameworks/TencentOpenAPI.xcframework` 是两条链路共用的交付制品。
 - 仓库没有 Xcode 工程、示例应用、测试 target、CI 配置或独立的构建脚本。
 - 不要声称可以在此仓库重新编译 SDK，或把头文件视为可单独修改的 SDK 实现。
 
@@ -11,6 +11,8 @@
 
 - `README.md`：项目及当前 SDK 版本的简要说明。
 - `QQOpenSDK.podspec`：CocoaPods 元数据、Git tag、系统依赖和二进制路径。
+- `Package.swift`：SwiftPM 定义，以本地 `binaryTarget(path:)` 直接引用 `Frameworks/TencentOpenAPI.xcframework`，并提供与 pod 同名的 `QQOpenSDK` wrapper product。
+- `Sources/QQOpenSDK/`：SPM wrapper 占位 target，不含实现逻辑，仅作为 product 锚点并声明系统依赖。
 - `Frameworks/TencentOpenAPI.xcframework/Info.plist`：XCFramework 切片和架构声明。
 - `Frameworks/TencentOpenAPI.xcframework/ios-arm64/`：iOS 真机切片。
 - `Frameworks/TencentOpenAPI.xcframework/ios-arm64_x86_64-simulator/`：iOS 模拟器切片。
@@ -41,6 +43,10 @@ pod spec lint QQOpenSDK.podspec
 plutil -lint Frameworks/TencentOpenAPI.xcframework/Info.plist
 plutil -lint Frameworks/TencentOpenAPI.xcframework/ios-arm64/TencentOpenAPI.framework/PrivacyInfo.xcprivacy
 plutil -lint Frameworks/TencentOpenAPI.xcframework/ios-arm64_x86_64-simulator/TencentOpenAPI.framework/PrivacyInfo.xcprivacy
+
+# SwiftPM manifest 静态检查与本地解析（验证 Package.swift）
+swift package dump-package
+swift package resolve
 ```
 
 - 没有配置独立代码格式化工具或其他 lint 命令；快速校验不能代替完整 lint 或宿主工程构建。
@@ -53,6 +59,8 @@ xcodebuild test -workspace <宿主工程.xcworkspace> -scheme <scheme> -destinat
 ```
 
 - 以上占位符必须替换为外部工程的实际值；本仓库不提供这些配置。
+- 本包仅声明 iOS 平台，`swift build`（默认 macOS 宿主）不适用于本包；SPM 集成的真实验证需在外部 iOS 宿主用 `xcodebuild -scheme <product> -destination 'generic/platform=iOS Simulator' build` 编译，或用 `xcodebuild -scheme <scheme> -destination 'generic/platform=iOS Simulator' build` 在包目录对 product 构建。
+- 采用本地 `binaryTarget(path:)` 使仓库自包含，代价是本包无法发布到 Swift Package Registry（registry 要求远程二进制）；基于 Git tag 的 SPM 集成不受影响，用法与 CocoaPods 一致。
 - 报告实际执行的检查及结果，明确区分语法检查、快速 lint、完整 lint、构建和测试。
 
 ## 维护约定
@@ -65,6 +73,8 @@ xcodebuild test -workspace <宿主工程.xcworkspace> -scheme <scheme> -destinat
 - podspec 的最低 iOS 部署版本为 15.0；变更时应与 SDK 制品和实际集成验证保持一致。
 - 变更隐私清单、许可证或 SDK 签名时，以上游制品和适用要求为准，不要猜测或自行生成声明。
 - 资源 bundle 固定引用真机切片的隐私清单；SDK 升级时比较两个切片的清单，并检查最终宿主 App 中 `QQOpenSDKPrivacy.bundle` 包含正确清单。
+- `Package.swift` 的 `products` / `platforms` 必须与 podspec 的 `name` / `version` / `ios.deployment_target` 保持一致；升级 SDK 时只替换 `Frameworks/` 内的 xcframework，不引入 zip 副本、第二份 xcframework 或 checksum。
+- 该 SDK 未提供可被 Swift `import` 的 Clang 模块；无论 CocoaPods 还是 SPM，用法都是 Objective-C 文本式 `#import <TencentOpenAPI/...>` 或 Swift 桥接头引用，不要在示例里写 `import TencentOpenAPI`。
 
 ## 代码风格与接口
 

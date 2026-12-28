@@ -90,6 +90,7 @@ __attribute__((visibility("default"))) @interface QQApiObject : NSObject
 //353新增两个字断给游戏侧使用，对齐微信sdk
 @property (nonatomic, copy) NSString *tagName;
 @property (nonatomic, copy) NSString *messageExt;
+@property (nonatomic, copy) NSString *shareExtJson; ///<(>=3.6.x)扩展参数 JSON 字符串，SDK 原样透传
 /*
  * 分享到QQ/TIM
  * SDK根据是否安装对应客户端进行判断，判断顺序：QQ > TIM

@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
 		<data>
-		esGx2t1F+90ifcIvwQVGW3Q9gRs=
+		NKliTtqzLJXKhwwDHu0WkxR97EQ=
 		</data>
 		<key>ios-arm64/TencentOpenAPI.framework/Headers/SDKDef.h</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64/TencentOpenAPI.framework/TencentOpenAPI</key>
 		<data>
-		Z1uHQ81nEmkg9Tdy7HRf7VEoACU=
+		OcEJlL83nER+udELH0RJ4Rfc7IM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/QQApiInterfaceObject.h</key>
 		<data>
-		esGx2t1F+90ifcIvwQVGW3Q9gRs=
+		NKliTtqzLJXKhwwDHu0WkxR97EQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/SDKDef.h</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/TencentOpenAPI</key>
 		<data>
-		KA0YPUXLMTMXXKbVsAFQjmDKRM8=
+		AqQlM8o/tKDcyzV4adgT7tYzPKY=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -89,7 +89,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zaU96f0KPDIQOvvSCFZI0o7rVNdHm8+lTtxuWq103VU=
+			M4eDQrg3tdQFSib6tcUS2/O9lWahINk73XanIaiagEI=
 			</data>
 		</dict>
 		<key>ios-arm64/TencentOpenAPI.framework/Headers/SDKDef.h</key>
@@ -124,7 +124,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			h1kkwM5bXCOLGg/RETdTWWhTwGygfDiSQK+Hgff9bdA=
+			fUmTtlZ5FHq/FGqd5OYpghmZ806lei/rJqUI7FgvK5o=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/Modules/module.modulemap</key>
@@ -145,7 +145,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zaU96f0KPDIQOvvSCFZI0o7rVNdHm8+lTtxuWq103VU=
+			M4eDQrg3tdQFSib6tcUS2/O9lWahINk73XanIaiagEI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TencentOpenAPI.framework/Headers/SDKDef.h</key>
@@ -180,7 +180,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4AB5OWgvX1KRfp22mNvlh4vZzUkhkAuyykEcBeblXTw=
+			IO/l+AuTTdbBOLj36O+3xFKBWoGLsgYXpVe6Qe3nVLw=
 			</data>
 		</dict>
 	</dict>
