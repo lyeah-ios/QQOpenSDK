@@ -9,7 +9,7 @@
 
 ## 目录与文件
 
-- `README.md`：项目及当前 SDK 版本的简要说明。
+- `README.md`：项目说明、当前 SDK 版本、CocoaPods / SwiftPM 安装与基于公开头文件的使用示例。
 - `QQOpenSDK.podspec`：CocoaPods 元数据、Git tag、系统依赖和二进制路径。
 - `Package.swift`：SwiftPM 定义，以本地 `binaryTarget(path:)` 直接引用 `Frameworks/TencentOpenAPI.xcframework`，并提供与 pod 同名的 `QQOpenSDK` wrapper product。
 - `Sources/QQOpenSDK/`：SPM wrapper 占位 target，不含实现逻辑，仅作为 product 锚点并声明系统依赖。
